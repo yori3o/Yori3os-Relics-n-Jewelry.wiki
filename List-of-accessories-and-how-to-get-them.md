@@ -14,7 +14,7 @@ DNT = Dungeons and Taverns mod
   - 100% in Stronghold gardens with the Enderscape mod
 
 ### 8. Void Amulet
-- Grants levitation when falling into the Endless abyss with a 3-minute cooldown, in exchange for permanently reducing your maximum health by 2.
+- Grants levitation when falling into the End void with a 3-minute cooldown, in exchange for permanently reducing your maximum health by 2.
 - **How to obtain:**
   - 7% in End City chests, including Enderscape. Also in End Castle with DNT.
 
