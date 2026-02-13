@@ -1,4 +1,4 @@
-## (Deprecated for version 0.1.0)
+## (Deprecated, for version 0.1.0)
 
 DNT = Dungeons and Taverns mod
 
