@@ -1,8 +1,10 @@
+## (Deprecated for version 0.1.0)
+
 DNT = Dungeons and Taverns mod
 
 ### 1-5. Rings with different inlays
 - Provides passive minor bonuses
-- **How to obtain:** Can be crafted from 3 gold ingots and a material (diamond, emerald, amethyst, netherite ingot, quartz)
+- **How to obtain:** Can be crafted from 3 gold ingots and a material (diamond, emerald, amethyst, netherite scrap, quartz)
 
 ### 6. Gold Aglet
 - +5% speed, **crafted** from 2 gold ingots and 1 gold nugget
